@@ -7,7 +7,7 @@
 - Throw drop party with mobs (players attack the mob for items)
 - Throw drop party into inventories (items drop into online player inventories)
 
-The plugin also comes with a wide range of configurable options (e.g. `drop-rate`, `delay`, `mob-ai`, `radius`). With a total of 20+ options, you are able to style and setup your drop parties with a great degree of flexibility! You also have nothing to worry performance wise as the plugin does majority of the heavy tasks asynchronously whenever it is able to!
+The plugin also comes with a wide range of configurable options (e.g. `drop-rate`, `delay`, `mob-ai`, `radius`). With a total of 20+ options, you are able to style and setup your drop parties with a great degree of flexibility! The best part? All these configurations can be done via an **in-game UI**! You also have nothing to worry performance wise as the plugin does majority of the heavy tasks asynchronously whenever it is able to!
 
 # Support
 Before reaching out for support, users are advised to look through the **[Tutorial section](https://github.com/tjtanjin/DropPartyFiesta/wiki/Tutorial)** and **[Default Configurations section](https://github.com/tjtanjin/DropPartyFiesta/wiki/Default-Configurations)** to ensure that they have done the setup correctly. Should one require further assistance, support is primarily provided on **[discord](https://discord.com/invite/X8VSdZvBQY)**. Alternatively, you may also create a github issue although there may be a longer delay in getting a response on github.
