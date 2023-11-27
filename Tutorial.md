@@ -7,7 +7,7 @@ Welcome to the plugin tutorial for **DropPartyFiesta**, your all-in-one plugin f
 - Throw drop party with mobs (players attack the mob for items)
 - Throw drop party into inventories (items drop into online player inventories)
 
-Note: For most use-cases, you have no need to touch config files at all. The default `config.yml` is good enough for most cases while party-specific configurations can be managed via an in-game UI! 
+Note: For most use-cases, you have no need to touch config files at all. The default `config.yml` is good enough for most cases while party-specific configurations can be managed via an in-game UI! The available configuration options are also clearly listed within the in-game editor.
 
 # Initial Setup
 
