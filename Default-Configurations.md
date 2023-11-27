@@ -66,7 +66,7 @@ parties-per-page: 10
 
 #####################################################################################
 #                                                                                   #
-#                               Sub Page Configurations                             #
+#                                 Page Configurations                               #
 #                                                                                   #
 #####################################################################################
 # title for party menu (color code not supported here)
