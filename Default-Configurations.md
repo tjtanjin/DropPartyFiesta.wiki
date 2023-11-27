@@ -59,6 +59,515 @@ max-inv-pages: 10
 parties-per-page: 10
 ```
 
+# menu/party.yml
+```
+# details for menu customisation as well as more templates may be found on our wiki:
+# https://github.com/TavernCraft-Devs/DropPartyFiesta/wiki/Tutorial#gui-customisation
+
+#####################################################################################
+#                                                                                   #
+#                               Sub Page Configurations                             #
+#                                                                                   #
+#####################################################################################
+# title for party menu (color code not supported here)
+title: "%party%"
+
+# size of menu, must be multiple of 9 (other values will be rounded up)
+size: 54
+
+# buttons for navigating items or adjusting party settings
+buttons:
+  drop-rate:
+    slot: 0
+    name: "&bDrop Rate"
+    lore:
+      - "&eValue: &a%droprate%"
+      - ""
+      - "&6Interval (in milliseconds)"
+      - "&6to throw items."
+      - ""
+      - "&9Left click &eto increase"
+      - "&9Right click &eto decrease"
+      - ""
+      - "&5Applies to:"
+      - "&dLocation | Player"
+    material: BOW
+    enchanted: false
+
+  drop-style:
+    slot: 1
+    name: "&bDrop Style"
+    lore:
+      - "&eValue: &a%dropstyle%"
+      - ""
+      - "&6Item throwing style:"
+      - "&aUP | DOWN | NORTH |"
+      - "&aSOUTH | EAST | WEST |"
+      - "&aRANDOM"
+      - ""
+      - "&9Left click &efor next choice"
+      - "&9Right click &efor previous choice"
+      - ""
+      - "&5Applies to:"
+      - "&dLocation | Player"
+    material: ENDER_CHEST
+    enchanted: false
+
+  drop-stack:
+    slot: 2
+    name: "&bDrop Stack"
+    lore:
+      - "&eValue: &a%dropstack%"
+      - ""
+      - "&6Drops items in stacks."
+      - ""
+      - "&9Click &eto toggle"
+      - ""
+      - "&5Applies to:"
+      - "&dAll"
+    material: HAY_BLOCK
+    enchanted: false
+
+  drop-order:
+    slot: 3
+    name: "&bDrop Order"
+    lore:
+      - "&eValue: &a%droporder%"
+      - ""
+      - "&6Order to throw items:"
+      - "&aSEQUENTIAL | RANDOM"
+      - ""
+      - "&9Left click &efor next choice"
+      - "&9Right click &efor previous choice"
+      - ""
+      - "&5Applies to:"
+      - "&dAll"
+    material: BOOK
+    enchanted: false
+
+  min-height:
+    slot: 9
+    name: "&bMin Height"
+    lore:
+      - "&eValue: &a%minheight%"
+      - ""
+      - "&6Min height to throw items."
+      - ""
+      - "&9Left click &eto increase"
+      - "&9Right click &eto decrease"
+      - ""
+      - "&5Applies to:"
+      - "&dLocation | Player"
+    material: SLIME_BALL
+    enchanted: false
+
+  max-height:
+    slot: 10
+    name: "&bMax Height"
+    lore:
+      - "&eValue: &a%maxheight%"
+      - ""
+      - "&6Max height to throw items."
+      - ""
+      - "&9Left click &eto increase"
+      - "&9Right click &eto decrease"
+      - ""
+      - "&5Applies to:"
+      - "&dLocation | Player"
+    material: SLIME_BLOCK
+    enchanted: false
+
+  min-radius:
+    slot: 11
+    name: "&bMin Radius"
+    lore:
+      - "&eValue: &a%minradius%"
+      - ""
+      - "&6Min radius to throw items."
+      - ""
+      - "&9Left click &eto increase"
+      - "&9Right click &eto decrease"
+      - ""
+      - "&5Applies to:"
+      - "&dLocation | Player"
+    material: OAK_SLAB
+    enchanted: false
+
+  max-radius:
+    slot: 12
+    name: "&bMax Radius"
+    lore:
+      - "&eValue: &a%maxradius%"
+      - ""
+      - "&6Max radius to throw items."
+      - ""
+      - "&9Left click &eto increase"
+      - "&9Right click &eto decrease"
+      - ""
+      - "&5Applies to:"
+      - "&dLocation | Player"
+    material: OAK_PLANKS
+    enchanted: false
+
+  fireworks:
+    slot: 18
+    name: "&bFireworks"
+    lore:
+      - "&eValue: &a%fireworks%"
+      - ""
+      - "&6Shoot fireworks when throwing."
+      - ""
+      - "&9Click &eto toggle"
+      - ""
+      - "&5Applies to:"
+      - "&dAll"
+    material: FIREWORK_ROCKET
+    enchanted: false
+
+  effects:
+    slot: 19
+    name: "&bParticle Effects"
+    lore:
+      - "&eValue: &a%effects%"
+      - ""
+      - "&6Choice of effect to show when"
+      - "&6throwing items, set possible"
+      - "&6choices in config.yml."
+      - ""
+      - "&9Left click &efor next choice"
+      - "&9Right click &efor previous choice"
+      - ""
+      - "&5Applies to:"
+      - "&dAll"
+    material: BLAZE_POWDER
+    enchanted: false
+
+  effects-count:
+    slot: 20
+    name: "&bEffects Count"
+    lore:
+      - "&eValue: &a%effectscount%"
+      - ""
+      - "&6Number of particles to show."
+      - ""
+      - "&9Left click &eto increase"
+      - "&9Right click &eto decrease"
+      - ""
+      - "&5Applies to:"
+      - "&dAll"
+    material: STICK
+    enchanted: false
+
+  delay:
+    slot: 21
+    name: "&bDelay"
+    lore:
+      - "&eValue: &a%delay%"
+      - ""
+      - "&6Delay (in seconds) before"
+      - "&6throwing items."
+      - ""
+      - "&9Left click &eto increase"
+      - "&9Right click &eto decrease"
+      - ""
+      - "&5Applies to:"
+      - "&dAll"
+    material: CLOCK
+    enchanted: false
+
+  expires:
+    slot: 27
+    name: "&bExpires"
+    lore:
+      - "&eValue: &a%expires%"
+      - ""
+      - "&6Whether to expire the"
+      - "&6drop party after a"
+      - "&6period of time"
+      - ""
+      - "&9Click &eto toggle"
+      - ""
+      - "&5Applies to:"
+      - "&dMob | Chat"
+    material: DEAD_BUSH
+    enchanted: false
+
+  expiry-time:
+    slot: 28
+    name: "&bExpiry Time"
+    lore:
+      - "&eValue: &a%expirytime%"
+      - ""
+      - "&6Time (in seconds) to host"
+      - "&6the drop party before it"
+      - "&6expires, used when expires"
+      - "&6is true"
+      - ""
+      - "&9Left click &eto increase"
+      - "&9Right click &eto decrease"
+      - ""
+      - "&5Applies to:"
+      - "&dMob | Chat"
+    material: SKELETON_SKULL
+    enchanted: false
+
+  per-player-limit:
+    slot: 29
+    name: "&bPer-Player Limit"
+    lore:
+      - "&eValue: &a%perplayerlimit%"
+      - ""
+      - "&6Whether to limit the amount"
+      - "&6of items a player can get"
+      - "&6in a drop party."
+      - ""
+      - "&9Click &eto toggle"
+      - ""
+      - "&5Applies to:"
+      - "&dMob | Chat | Inventory"
+    material: CHEST
+    enchanted: false
+
+  limit-amount:
+    slot: 30
+    name: "&bLimit Amount"
+    lore:
+      - "&eValue: &a%limitamount%"
+      - ""
+      - "&6Limit to the number of items"
+      - "&6collected by each player in"
+      - "&6a single drop party, used"
+      - "&6when per-player limit is true"
+      - ""
+      - "&9Left click &eto increase"
+      - "&9Right click &eto decrease"
+      - ""
+      - "&5Applies to:"
+      - "&dMob | Chat | Inventory"
+    material: WHEAT
+    enchanted: false
+
+  show-mob-name:
+    slot: 36
+    name: "&bShow Mob Name"
+    lore:
+      - "&eValue: &a%showmobname%"
+      - ""
+      - "&6Whether to show the name"
+      - "&6of the mob."
+      - ""
+      - "&9Click &eto toggle"
+      - ""
+      - "&5Applies to:"
+      - "&dMob"
+    material: FEATHER
+    enchanted: false
+
+  silent-mob:
+    slot: 37
+    name: "&bSilent Mob"
+    lore:
+      - "&eValue: &a%silentmob%"
+      - ""
+      - "&6Silent the mob to disable"
+      - "&6any sound it makes."
+      - ""
+      - "&9Click &eto toggle"
+      - ""
+      - "&5Applies to:"
+      - "&dMob"
+    material: CREEPER_HEAD
+    enchanted: false
+
+  mob-knockback:
+    slot: 38
+    name: "&bMob Knockback"
+    lore:
+      - "&eValue: &a%mobknockback%"
+      - ""
+      - "&6Whether to disable mob"
+      - "&6knockback when hit."
+      - ""
+      - "&9Click &eto toggle"
+      - ""
+      - "&5Applies to:"
+      - "&dMob"
+    material: NETHERITE_AXE
+    enchanted: false
+
+  no-ai-mob:
+    slot: 39
+    name: "&bMob AI"
+    lore:
+      - "&eValue: &a%mobai%"
+      - ""
+      - "&6Whether to keep mob AI."
+      - ""
+      - "&9Click &eto toggle"
+      - ""
+      - "&5Applies to:"
+      - "&dMob"
+    material: CONDUIT
+    enchanted: true
+
+  min-players:
+    slot: 45
+    name: "&bMin Players"
+    lore:
+      - "&eValue: &a%minplayers%"
+      - ""
+      - "&6Min number of players required."
+      - ""
+      - "&9Left click &eto increase"
+      - "&9Right click &eto decrease"
+      - ""
+      - "&5Applies to:"
+      - "&dAll"
+    material: PLAYER_HEAD
+    enchanted: false
+
+  sound-type:
+    slot: 46
+    name: "&bSound"
+    lore:
+      - "&eValue: &a%soundtype%"
+      - ""
+      - "&6Choice of sound to play, set"
+      - "&6possible choices in config.yml."
+      - ""
+      - "&9Left click &efor next choice"
+      - "&9Right click &efor previous choice"
+      - ""
+      - "&5Applies to:"
+      - "&dAll"
+    material: MUSIC_DISC_13
+    enchanted: false
+
+  broadcast:
+    slot: 47
+    name: "&bBroadcast"
+    lore:
+      - "&eValue: &a%broadcast%"
+      - ""
+      - "&6Whether to broadcast drop"
+      - "&6party in the chat."
+      - ""
+      - "&9Click &eto toggle"
+      - ""
+      - "&5Applies to:"
+      - "&dAll"
+    material: RED_BANNER
+    enchanted: false
+
+  per-item-message:
+    slot: 48
+    name: "&bPer-Item Message"
+    lore:
+      - "&eValue: &a%peritemmessage%"
+      - ""
+      - "&6Whether to send message to"
+      - "&6player on every item collection."
+      - ""
+      - "&9Click &eto toggle"
+      - ""
+      - "&5Applies to:"
+      - "&dChat | Inventory"
+    material: PAPER
+    enchanted: false
+
+  previous-page:
+    slot: 50
+    name: "&bPrevious Page"
+    lore:
+      - "&eGo to Page &b%page%"
+    material: ARROW
+    enchanted: false
+
+  summary:
+    slot: 51
+    name: "&bSummary"
+    lore:
+      - "&eDrop Rate: &a%droprate%"
+      - "&eDrop Style: &a%dropstyle%"
+      - "&eDrop Stack: &a%dropstack%"
+      - "&eDrop Order: &a%droporder%"
+      - "&eMin Height: &a%minheight%"
+      - "&eMax Height: &a%maxheight%"
+      - "&eMin Radius: &a%minradius%"
+      - "&eMax Radius: &a%maxradius%"
+      - "&eFireworks: &a%fireworks%"
+      - "&eEffects: &a%effects%"
+      - "&eEffects Count: &a%effectscount%"
+      - "&eDelay: &a%delay%"
+      - "&eExpires: &a%expires%"
+      - "&eExpiry Time: &a%expirytime%"
+      - "&ePer-Player Limit: &a%perplayerlimit%"
+      - "&eLimit Amount: &a%limitamount%"
+      - "&eShow Mob Name: &a%showmobname%"
+      - "&eSilent Mob: &a%silentmob%"
+      - "&eMob Knockback: &a%mobknockback%"
+      - "&eMob AI: &a%mobai%"
+      - "&eMin Players: &a%minplayers%"
+      - "&eSound Type: &a%soundtype%"
+      - "&eBroadcast: &a%broadcast%"
+      - "&ePer-Item Message: &a%peritemmessage%"
+    material: COMPASS
+    enchanted: false
+
+  save:
+    slot: 52
+    name: "&bSave"
+    lore:
+      - "&eSave changes"
+      - ""
+      - "&cNote: Close the inventory to"
+      - "&ccancel your changes made."
+    material: GREEN_WOOL
+    enchanted: false
+
+  next-page:
+    slot: 53
+    name: "&bNext Page"
+    lore:
+      - "&eGo to Page &b%page%"
+    material: ARROW
+    enchanted: false
+
+# layout and slots to use for showing items in menu
+items:
+  slots:
+    - 5
+    - 6
+    - 7
+    - 8
+    - 14
+    - 15
+    - 16
+    - 17
+    - 23
+    - 24
+    - 25
+    - 26
+    - 32
+    - 33
+    - 34
+    - 35
+
+# background for menu
+background:
+  4: BLUE_STAINED_GLASS_PANE
+  13: BLUE_STAINED_GLASS_PANE
+  22: BLUE_STAINED_GLASS_PANE
+  31: BLUE_STAINED_GLASS_PANE
+  40: BLUE_STAINED_GLASS_PANE
+  49: BLUE_STAINED_GLASS_PANE
+  41: BLUE_STAINED_GLASS_PANE
+  42: BLUE_STAINED_GLASS_PANE
+  43: BLUE_STAINED_GLASS_PANE
+  44: BLUE_STAINED_GLASS_PANE
+  50: BLUE_STAINED_GLASS_PANE
+```
+
 # en.yml
 ```
 # plugin prefix
