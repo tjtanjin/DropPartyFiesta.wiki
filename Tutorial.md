@@ -143,3 +143,7 @@ The in-game editor is well furnished for you to configure your drop parties. Her
 
 The entire section on the left shows the 24 available options which you may interact with to configure your drop party. The top-right section is where you'll place the items you wish to include in the drop parties. Finally, the bottom-right section is where you may view a summary by hovering over the compass, navigate the inventory pages as well as save your configurations. When in doubt, hover over the items and you will get a clear explanation such as below:
 ![2023-11-27_23 20 57](https://github.com/tjtanjin/DropPartyFiesta/assets/43908963/4ac39143-a561-4bc8-a59f-c871266fde4c)
+
+# GUI Customisation
+
+While the GUI is fully customisable, this is not encouraged since the GUI is only viewed and used by admins. However, if you insist, you may refer to the default configurations for the GUI which has detailed comments on how you may change the UI.
