@@ -11,7 +11,7 @@ Note: For most use-cases, you have no need to touch config files at all. The def
 
 # Initial Setup
 
-The initial setup of the plugin is very simple. By default, the plugin works out of the box and you can start throwing an example party in-game. Simply **[download the JAR file from spigot](https://www.spigotmc.org/resources/quicktax.96495/)**, drop it into your server and do a quick restart!
+The initial setup of the plugin is very simple. By default, the plugin works out of the box and you can start throwing an example party in-game. Simply **[download the JAR file from spigot](https://www.spigotmc.org/resources/droppartyfiesta.113746/)**, drop it into your server and do a quick restart!
 
 # General Configurations
 
