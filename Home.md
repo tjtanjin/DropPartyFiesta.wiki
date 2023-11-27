@@ -1,8 +1,8 @@
 # Introduction
 
 **DropPartyFiesta** is a plugin that adds highly configurable and exciting means of distributing items to players in the form of parties. **Fun** is an important element for players, and what better way but to hype things up with drop parties in a myriad of ways? This plugin supports the following means of throwing drop parties:
-- Throw drop party at pre-defined locations
-- Throw drop party at player location
+- Throw drop party at pre-defined locations (players pick up items shot from locations)
+- Throw drop party at player location (players pick up items shot from a player)
 - Throw drop party in chat (players click on a message for items)
 - Throw drop party with mobs (players attack the mob for items)
 - Throw drop party into inventories (drops into online player inventories)
