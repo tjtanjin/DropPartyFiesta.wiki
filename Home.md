@@ -5,7 +5,7 @@
 - Throw drop party at player location (players pick up items shot from a player)
 - Throw drop party in chat (players click on a message for items)
 - Throw drop party with mobs (players attack the mob for items)
-- Throw drop party into inventories (drops into online player inventories)
+- Throw drop party into inventories (items drop into online player inventories)
 
 The plugin also comes with a wide range of configurable options (e.g. `drop-rate`, `delay`, `mob-ai`, `radius`). With a total of 20+ options, you are able to style and setup your drop parties with a great degree of flexibility! You also have nothing to worry performance wise as the plugin does majority of the heavy tasks asynchronously whenever it is able to!
 
