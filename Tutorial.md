@@ -135,3 +135,10 @@ The plugin comes with the following permissions and their associated commands/ac
 - `dp.stop`
   - Command: /dp stop <name>
   - Description: stops drop party (if name is not provided, stops all drop parties)
+
+# In-Game Editor
+
+The in-game editor is well furnished for you to configure your drop parties. Here is an example of how the UI looks:
+![2023-11-27_23 20 41](https://github.com/tjtanjin/DropPartyFiesta/assets/43908963/43a6457e-180d-473b-a9cd-20c2a536cb2c)
+The entire section on the left shows the 24 available options which you may interact with to configure your drop party. The top-right section is where you'll place the items you wish to include in the drop parties. Finally, the bottom-right section is where you may view a summary by hovering over the compass, navigate the inventory pages as well as save your configurations. When in doubt, hover over the items and you will get a clear explanation such as below:
+![2023-11-27_23 20 57](https://github.com/tjtanjin/DropPartyFiesta/assets/43908963/4ac39143-a561-4bc8-a59f-c871266fde4c)
