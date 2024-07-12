@@ -586,6 +586,8 @@ background:
 prefix: '&6[&bDPFiesta&6] '
 
 # messages that support placeholders have them listed as comments on the right of the message
+# hexadeciaml color codes are also supported (e.g. #ff0000, #00ff00)
+# if you need # in your string but not as a color code, escape it with \ (e.g. \#hashtag)
 
 # general messages
 reload-success: '&aDropPartyFiesta has been reloaded!'
@@ -598,10 +600,10 @@ unexpected-error: '&cAn unexpected error has occurred, please contact the plugin
 # party messages
 party-not-exist: '&cThe party &6%party% &cdoes not exist!' # %party%
 party-exist: '&cThe party &6%party% &calready exists!' # %party%
-party-not-ongoing: '&cThere is currently no drop party for &6%party%&c!'
+party-not-ongoing: '&cThere is currently no drop party for &6%party%&c!' # %party%
 party-clone-success: '&aParty &6%newparty% &acloned successfully from &6%oldparty%&a!' # %newparty%, %oldparty%
-location-particles-on: '&aParticles turned on at locations for &6%party%&a!'
-location-particles-off: '&aParticles turned off at locations for &6%party%&a!'
+location-particles-on: '&aParticles turned on at locations for &6%party%&a!' # %party%
+location-particles-off: '&aParticles turned off at locations for &6%party%&a!' # %party%
 save-party-changes: '&aChanges to &6%party% &ahave been saved!' # %party%
 cancel-party-changes: '&cChanges to &6%party% &chave been cancelled!' # %party%
 party-deleted: '&aThe party &6%party% &ahas been deleted!' # %party%
@@ -609,27 +611,32 @@ not-enough-min-players: '&cNot enough minimum players to throw drop party!' # %p
 player-not-online: '&cThe player &b%player% &cis not online!' # %player%
 invalid-mob: '&cThe mob &b%mob% &cis not valid!' # %mob%
 no-set-locations: '&cNo party point set to throw drop party!' # %party%
-set-point-success: '&aParty point set successfully for &6%party%&a!'
-set-point-fail: '&cFailed to set party point for &6%party%&c!'
-unset-point-success: '&aParty point removed successfully for &6%party%&a!'
-unset-point-fail: '&cUnable to find party point to remove for &6%party%&c!'
-unset-all-point-success: '&aAll party points removed successfully for &6%party%&a!'
-unset-all-point-fail: '&cFailed to remove all party points for &6%party%&c!'
-location-party-delay: '&aA &b%party% &adrop party is starting at set locations in &6%delay% &aseconds!' # %party%, %delay%
-location-party-thrown: '&aA &b%party% &adrop party has been thrown at set locations!' # %party%
-player-party-delay: '&aA &b%party% &adrop party is starting around &e%player% &ain &6%delay% &aseconds!' # %party%, %player%, %delay%
-player-party-thrown: '&aA &b%party% &adrop party has been thrown around &6%player%&a!' # %player%, %party%
-mob-party-delay: '&aA &b%party% &adrop party mob is spawning in &6%delay% &aseconds!' # %party%, %delay%
-mob-party-thrown: '&aA &b%party% &adrop party has been thrown via a &6%mob% &amob!' # %mob%, %party%
-chat-party-delay: '&aA &b%party% &adrop party is starting in chat in &6%delay% &aseconds!' # %party%, %delay%
-chat-party-thrown: '&aA &b%party% &adrop party has been thrown in chat!' # %party%
+set-display-name-success: '&aSuccessfully set display name to %party_display_name% &afor &6%party%&a!' # %party%, # %party_display_name%
+set-display-name-fail: '&cFailed to set display name to %party_display_name% &cfor &6%party%&c!' # %party%, # %party_display_name%
+set-point-success: '&aParty point set successfully for &6%party%&a!' # %party%
+set-point-fail: '&cFailed to set party point for &6%party%&c!' # %party%
+unset-point-success: '&aParty point removed successfully for &6%party%&a!' # %party%
+unset-point-fail: '&cUnable to find party point to remove for &6%party%&c!' # %party%
+unset-all-points-success: '&aAll party points removed successfully for &6%party%&a!' # %party%
+unset-all-points-fail: '&cFailed to remove all party points for &6%party%&c!' # %party%
+location-party-delay: '&aA &b%party_display_name% &adrop party is starting at set locations in &6%delay% &aseconds!' # %party%, %party_display_name%, %delay%
+location-party-thrown: '&aA &b%party_display_name% &adrop party has been thrown at set locations!' # %party%, %party_display_name%
+player-party-delay: '&aA &b%party_display_name% &adrop party is starting around &e%player% &ain &6%delay% &aseconds!' # %party%, %player%, %delay%, %party_display_name%
+player-party-thrown: '&aA &b%party_display_name% &adrop party has been thrown around &6%player%&a!' # %player%, %party%, %party_display_name%
+mob-party-delay: '&aA &b%party_display_name% &adrop party mob is spawning in &6%delay% &aseconds!' # %party%, %delay%, %party_display_name%
+mob-party-thrown: '&aA &b%party_display_name% &adrop party has been thrown via a &6%mob% &amob!' # %mob%, %party%, %party_display_name%
+mob-collection-limit-reached: '&cYou have reached the collection limit!'
+chat-party-delay: '&aA &b%party_display_name% &adrop party is starting in chat in &6%delay% &aseconds!' # %party%, %delay%, %party_display_name%
+chat-party-thrown: '&aA &b%party_display_name% &adrop party has been thrown in chat!' # %party%, %party_display_name%
 chat-drop-message: '&e[&aClick To Collect&e]'
 chat-item-received: '&b%player% &areceived &6%item% &afrom the chat drop party!' # %player%, %item%
-inventory-party-delay: '&aA &b%party% &adrop party is dropping into player inventories in &6%delay% &aseconds!' # %party%, %delay%
-inventory-party-thrown: '&aA &b%party% &adrop party has been thrown into online player inventories!' # %party%
-inventory-item-received: '&aYou received &6%item% &afrom the inventory drop party!'
+chat-collection-limit-reached: '&cYou have reached the collection limit!'
+inventory-party-delay: '&aA &b%party_display_name% &adrop party is dropping into player inventories in &6%delay% &aseconds!' # %party%, %delay%, %party_display_name%
+inventory-party-thrown: '&aA &b%party_display_name% &adrop party has been thrown into online player inventories!' # %party%, %party_display_name%
+inventory-item-received: '&aYou received &6%item% &afrom the inventory drop party!' # %item%
 all-party-stopped: '&aStopped all drop parties!'
 party-stopped: '&aThe &b%party% &adrop party has been stopped!' # %party%
+legacy-version-limitation: "&cThis feature is only available in versions 1.12+!"
 
 # name to show above mob if 'show mob name' is set to true for a party
 mob-name-format: "&6[&bDPF&6] &a%mob%"
@@ -654,7 +661,7 @@ help-body: |
   &a/dp throw chat <party> &b- throw party via clickable text in chat
   &a/dp throw inventory <party> &b- throw party into player inventories
   &a/dp stop <party> &b- stops an ongoing drop party
-  &a/dp help &b- list available commands
+  &a/dp help &b- view the list of commands
   &a/dp reload &b- reload the plugin (will stop all ongoing parties)
 
 # %page% is the next page number
