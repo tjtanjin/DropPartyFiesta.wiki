@@ -37,11 +37,16 @@ sound-types:
   - ENTITY_FIREWORK_ROCKET_LAUNCH
 effects:
   - VILLAGER_HAPPY
+show-boss-bar: true
+boss-bar-colors: ["PURPLE", "PINK", "RED", "YELLOW", "GREEN", "BLUE"]
+boss-bar-title: "&aDrop Party: %party_display_name%"
 points-particle: SOUL_FIRE_FLAME
 ```
 The `drop-sound` determines the sound played when a drop party is started. This can be a good way to alert your players who are alt-tabbed but have sound enabled when a party is being thrown.
 
 The `sound-types` and `effects` determine the selection list of sound/effects that can be configured when items are being thrown. This selection list is used when configuring parties via the in-game UI.
+
+From version 1.2.0, boss bar has been added and is enabled by setting `show-boss-bar` to `true`. The `boss-bar-title` and `boss-bar-colors` options are used to configure the appearance of the boss bar. Note that if multiple colors are specified (which is the default), the boss bar cycles through the colors on every update.
 
 Lastly, `points-particle` is used to show where you have set the locations to throw drop parties. It can be toggled on and off via the `/dp togglepoints <party>` command in-game.
 
