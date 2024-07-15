@@ -192,3 +192,11 @@ Normal minecraft color codes (e.g. `'&c'`) are still supported!
 # GUI Customisation
 
 While the GUI is fully customisable, this is not encouraged since the GUI is only viewed and used by admins. However, if you insist, you may refer to the default configurations for the GUI which has detailed comments on how you may change the UI.
+
+# Migration Guide
+
+This section is relevant if you're looking to migrate from [**DropParty**](https://www.spigotmc.org/resources/dropparty.118050/) over to [**DropPartyFiesta**](https://www.spigotmc.org/resources/droppartyfiesta.113746/). Migration can be done in 3 quick steps:
+
+1) Replace the lite version JAR with the premium version JAR and restart your server.
+2) Copy the contents of your parties folder from `dropparty` folder into `droppartyfiesta` folder and reload the plugin.
+3) If you are using any permission nodes, update it to match the premium plugin (e.g. `dp.throw.*` -> `dpfiesta.throw.*`).
