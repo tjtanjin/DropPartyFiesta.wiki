@@ -50,6 +50,34 @@ From version 1.2.0, boss bar has been added and is enabled by setting `show-boss
 
 Lastly, `points-particle` is used to show where you have set the locations to throw drop parties. It can be toggled on and off via the `/dp togglepoints <party>` command in-game.
 
+# Random Drop Configurations
+
+The random drop configurations are only relevant if you're trying to randomize your drop parties. This is done by specifying a list of `random-drops` where each random drop also contains a `drops` list. The default setup is as shown below:
+```
+random-drops:
+  random1:
+    drops:
+      - mob;cow;example
+      - mob;pig;example
+      - mob;sheep;example
+  random2:
+    drops:
+      - player;%random_player%;example
+      - location;example
+  random3:
+    drops:
+      - chat;example
+      - inventory;example
+```
+In short, the above setup defines 3 groups of random drops (`random1`, `random2` and `random3`). Within each random drop, the `drops` list specify the parties that may be thrown in the format `<throw type>;<optional player|mob>;<party>`. Note that `<throw type>` here refers to one of the following 5 supported types:
+- mob
+- player
+- location
+- chat
+- inventory
+
+The `<optional player|mob`> is only applicable if `<throw type>` is `mob` or `player` and `<party>` specifies the party to be thrown. If in doubt, try running `/dp random random1` a few times in-game to observe the behavior!
+
 # Miscellaneous Configurations
 
 There are 2 miscellaneous configurations that are as below:
