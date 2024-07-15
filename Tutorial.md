@@ -76,7 +76,7 @@ In short, the above setup defines 3 groups of random drops (`random1`, `random2`
 - chat
 - inventory
 
-The `<optional player|mob`> is only applicable if `<throw type>` is `mob` or `player` and `<party>` specifies the party to be thrown. If in doubt, try running `/dp random random1` a few times in-game to observe the behavior!
+The `<optional player|mob`> is only applicable if `<throw type>` is `mob` or `player`, while `<party>` specifies the party to be thrown. If in doubt, try running `/dp random random1` a few times in-game to observe the behavior!
 
 # Miscellaneous Configurations
 
