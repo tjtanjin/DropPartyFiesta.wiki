@@ -137,39 +137,43 @@ The plugin comes with the following permissions and their associated commands/ac
   - Command: /dp togglepoints <party>
   - Description: toggles particles to visualize locations for a party
 
-- `dp.help`
+- `dpfiesta.help`
   - Command: /dp help
   - Description: shows all commands
 
-- `dp.reload`
+- `dpfiesta.reload`
   - Command: /dp reload
   - Description: reloads the plugin
 
-- `dp.throw.*`
+- `dpfiesta.throw.*`
   - Command: /dp throw
   - Description: throws all types of drop parties
 
-- `dp.throw.location`
+- `dpfiesta.throw.location`
   - Command: /dp throw location <party>
   - Description: throws location drop parties
 
-- `dp.throw.player`
+- `dpfiesta.throw.player`
   - Command: /dp throw player <player> <party>
   - Description: throws player drop parties
 
-- `dp.throw.mob`
+- `dpfiesta.throw.mob`
   - Command: /dp throw mob <mob> <party>
   - Description: throws mob drop parties
 
-- `dp.throw.chat`
+- `dpfiesta.throw.chat`
   - Command: /dp throw chat <party>
   - Description: throws chat drop parties
 
-- `dp.throw.inventory`
+- `dpfiesta.throw.inventory`
   - Command: /dp throw inventory <party>
   - Description: throws inventory drop parties
 
-- `dp.stop`
+- `dpfiesta.random`
+  - Command: /dp random <random drop>
+  - Description: picks a party randomly to throw
+
+- `dpfiesta.stop`
   - Command: /dp stop <name>
   - Description: stops drop party (if name is not provided, stops all drop parties)
 
