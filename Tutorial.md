@@ -200,3 +200,5 @@ This section is relevant if you're looking to migrate from [**DropParty**](https
 1) Replace the lite version JAR with the premium version JAR and restart your server.
 2) Copy the contents of your parties folder from `dropparty` folder into `droppartyfiesta` folder and reload the plugin.
 3) If you are using any permission nodes, update it to match the premium plugin (e.g. `dp.throw.*` -> `dpfiesta.throw.*`).
+
+Note: It is **not recommended** to copy over the `lang/en.yml` file and `menu/party.yml` files as the premium version has new fields not present in the lite version. If you do choose to copy those over, you will have to manually patch the missing fields.
