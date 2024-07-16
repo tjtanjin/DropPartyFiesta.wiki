@@ -69,14 +69,14 @@ random-drops:
       - chat;example
       - inventory;example
 ```
-In short, the above setup defines 3 groups of random drops (`random1`, `random2` and `random3`). Within each random drop, the `drops` list specify the parties that may be thrown in the format `<throw type>;<optional player|mob>;<party>`. Note that `<throw type>` here refers to one of the following 5 supported types:
+In short, the above setup defines 3 groups of random drops (`random1`, `random2` and `random3`). Within each random drop, the `drops` list specifies the parties that may be thrown in the format `<throw type>;<optional player|mob>;<party>`. Note that `<throw type>` here refers to one of the following 5 supported ways to throw your drop party:
 - mob
 - player
 - location
 - chat
 - inventory
 
-The `<optional player|mob`> is only applicable if `<throw type>` is `mob` or `player`, while `<party>` specifies the party to be thrown. If in doubt, try running `/dp random random1` a few times in-game to observe the behavior!
+The `<optional player|mob`> is only applicable if `<throw type>` is `mob` or `player`, while `<party>` specifies the party to be thrown. In addition, players may also be randomized via the `%random_player%` placeholder as shown in the `random2` example. If in doubt about the usage of this section, try running `/dp random random1` a few times in-game to observe the behavior!
 
 # Miscellaneous Configurations
 
